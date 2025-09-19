@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "surf-progress-assistant": {
+      "command": "uv",
+      "args": ["run", "python", "surf_mcp_server.py"],
+      "cwd": "/Users/alexanderorr/Projects/sprsld/surf-progress-assistant"
+    }
+  }
+}

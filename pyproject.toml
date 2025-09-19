@@ -1,0 +1,12 @@
+[project]
+name = "surf-progress-assistant"
+version = "0.1.0"
+description = "Surf session tracking and progress analysis with MCP integration"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.10.1",
+]
+
+[project.scripts]
+surf-progress-mcp = "surf_mcp_server:mcp.run"
